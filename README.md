@@ -25,4 +25,7 @@ I studied the **Infrastructure as Code** approach, created declarative infrastru
 **App Monitoring Tools**: <br>
 I set up **Application Monitoring** with **Prometheus**, implemented **Alerting** using **Alertmanager**, and visualized metrics with **Grafana**. I learned how to create dashboards, configure alerts, and integrate monitoring into production workflows.
 
+**Exam Preparation & Regular Exam**: <br>
+[Exam Prep 1 - Task 1](https://github.com/trayanaboykova/Reading-List-Azure) <br>
+
 *Throughout the **[Containers and Cloud](https://softuni.bg/trainings/4962/containers-and-cloud-july-2025)** цоурсе, I gained practical, end-to-end experience in containerization, cloud deployments, orchestration, IaC, and monitoring—equipping me to deliver cloud-native, scalable, and observable applications.*  
