@@ -2,7 +2,7 @@
 
 Tasks and projects from my **Containers and Cloud** course at <a href="https://softuni.bg/">SoftUni</a>  
 
-<b> Course Curriculum: [Containers and Cloud](https://softuni.bg/trainings/YOUR-COURSE-ID/containers-and-cloud) </b>
+<b> Course Curriculum: [Containers and Cloud](https://softuni.bg/trainings/4962/containers-and-cloud-july-2025) </b>
 
 **Linux and Linux Shell - Part I**: <br>
 In this module, I learned the fundamentals of **Operating Systems** with a focus on **Linux OS**. I explored the **Linux File System**, understood **Input/Output Streams**, and practiced **Command Sequences** to automate tasks and navigate the system efficiently.
